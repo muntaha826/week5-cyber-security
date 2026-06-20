@@ -226,3 +226,32 @@
 {"level":"info","message":"New user registered: test@test.com"}
 {"level":"warn","message":"Invalid API key attempt from IP: ::1"}
 {"level":"warn","message":"Invalid API key attempt from IP: ::1"}
+{"level":"info","message":"Server started"}
+{"level":"info","message":"Server started"}
+{"level":"warn","message":"Invalid API key attempt from IP: ::1"}
+{"level":"info","message":"Server started"}
+{"level":"warn","message":"[VULNERABLE] Search query received: Electronics"}
+{"level":"info","message":"[SECURE] Search query sanitized: Electronics"}
+{"level":"warn","message":"[VULNERABLE] Search query received: ' OR '1'='1"}
+{"level":"warn","message":"[SQLi DETECTED] Injection attempt: ' OR '1'='1"}
+{"level":"warn","message":"[SQLi DETECTED] Injection attempt: ' OR '1'='1"}
+{"level":"warn","message":"[SQLi DETECTED] Injection attempt: ' OR '1'='1"}
+{"level":"warn","message":"[SQLi DETECTED] Injection attempt: ' OR '1'='1"}
+{"level":"info","message":"[SECURE] Search query sanitized:  OR 11"}
+{"level":"warn","message":"[VULNERABLE] Search query received: Electronics"}
+{"level":"info","message":"[SECURE] Search query sanitized: Electronics"}
+{"level":"warn","message":"[VULNERABLE] Search query received: ' OR '1'='1"}
+{"level":"warn","message":"[SQLi DETECTED] Injection attempt: ' OR '1'='1"}
+{"level":"warn","message":"[SQLi DETECTED] Injection attempt: ' OR '1'='1"}
+{"level":"warn","message":"[SQLi DETECTED] Injection attempt: ' OR '1'='1"}
+{"level":"warn","message":"[SQLi DETECTED] Injection attempt: ' OR '1'='1"}
+{"level":"warn","message":"[VULNERABLE] Search query received: ' OR '1'='1"}
+{"level":"warn","message":"[SQLi DETECTED] Injection attempt: ' OR '1'='1"}
+{"level":"warn","message":"[SQLi DETECTED] Injection attempt: ' OR '1'='1"}
+{"level":"warn","message":"[SQLi DETECTED] Injection attempt: ' OR '1'='1"}
+{"level":"warn","message":"[SQLi DETECTED] Injection attempt: ' OR '1'='1"}
+{"level":"info","message":"[SECURE] Search query sanitized:  OR 11"}
+{"level":"info","message":"Transfer request: 100 to friend@example.com"}
+{"level":"info","message":"Transfer request: 100 to friend@example.com"}
+{"level":"info","message":"Transfer request: 100 to friend@example.com"}
+{"level":"info","message":"Transfer request: 100 to friend@example.com"}
